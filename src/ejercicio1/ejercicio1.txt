@@ -1,0 +1,5 @@
+Generalización simbólica:
+Las reglas del lenguaje son las que marcan cómo deben escribirse las instrucciones para que sean entendidas por la computadora. Incluyen la sintaxis, que define la forma correcta de escribir las expresiones, y la semántica, que da significado a lo que se escribe. En resumen, son las normas que aseguran que el programa sea claro, sin ambigüedades y pueda ser interpretado correctamente.
+
+Creencias de los profesionales:
+Muchos programadores consideran “mejores” aquellos lenguajes con una sintaxis clara y cercana a la forma matemática, porque facilitan la lectura y el razonamiento. También valoran que el lenguaje tenga bases formales sólidas, sea preciso, limpio y fácil de mantener, y que permita enfocarse más en resolver problemas que en pelear con la forma de escribir el código.

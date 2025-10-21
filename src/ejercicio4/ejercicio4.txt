@@ -1,0 +1,33 @@
+Ejercicio 4 – Explicación de las características de la OOP utilizadas
+
+En los ejercicios anteriores apliqué varias características de la Programación Orientada a Objetos (OOP) para organizar y estructurar el código de una manera más clara y modular.
+
+1. Encapsulamiento:
+Usé esta característica al definir la interfaz ITarea y los métodos getTitulo(), getDescripcion(), getEstado(), getDificultad() y getVencimiento().
+Gracias a estos métodos, el acceso a los datos internos de cada tarea está controlado, evitando que otras partes del programa modifiquen directamente los atributos.
+Por ejemplo:
+Tarea.prototype.getTitulo = function() {
+    return this.titulo;
+};
+Esto permite obtener el título sin alterar el valor real almacenado.
+
+2. Abstracción:
+La interfaz ITarea define la estructura general que debe tener una tarea (sus atributos y los métodos que la representan), pero sin entrar en los detalles de cómo se implementan.
+Esto facilita entender qué hace una tarea, sin necesidad de conocer cómo está construida internamente.
+
+3. Modularidad:
+Separé el código en distintos archivos (Tarea.ts, input.ts y main.ts), lo que mejora la organización y la mantenibilidad del programa.
+Cada módulo tiene una responsabilidad específica:
+- Tarea.ts define la estructura y comportamiento de las tareas.
+- input.ts maneja la entrada de datos del usuario.
+- main.ts coordina la lógica principal del programa.
+Esta división es una buena práctica OOP, ya que permite reutilizar y modificar partes del código sin afectar al resto.
+
+4. Reutilización:
+Gracias a la creación del “molde” Tarea, puedo generar fácilmente múltiples tareas nuevas con new Tarea(...).
+Esto muestra cómo la OOP permite crear varios objetos basados en una misma definición, evitando repetir código.
+
+Características no utilizadas:
+No utilicé herencia ni polimorfismo porque el problema no lo requería.
+El programa solo gestiona un tipo de entidad (tareas) y no hay necesidad de crear subclases ni redefinir comportamientos.
+Si en el futuro el sistema creciera, por ejemplo, agregando distintos tipos de tareas (tareas personales, laborales, urgentes, etc.), entonces sí sería útil aplicar herencia y polimorfismo.
